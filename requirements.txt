@@ -1,0 +1,6 @@
+torch>=2.4
+numpy
+scipy
+pandas
+opencv-python-headless>=4.8
+imageio-ffmpeg
