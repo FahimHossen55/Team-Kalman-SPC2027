@@ -48,7 +48,5 @@ Needs a GPU. The datasets are not included. Training is random on a GPU, so a ne
 
 **Robustness strategy.** Blocks with too few skin pixels are marked invalid and can be switched off, so the model can rely on the remaining parts of the face. During training, the block signals are randomly degraded to imitate conditions such as low light, low resolution, low frame rate and partial masking. The code can also apply some of these conditions to the video pixels for testing.
 
-**Limitations.** The simulated conditions do not replace real recordings. The ensemble uses the whole recording and therefore works offline only. The system has not been tested on a Raspberry Pi or on a live camera stream.
-
 ## Relation to the experiments
 This package is a cleaned port of the code of our G3 experiment; the face worker is unchanged. The experiment's ablations (other models, narrow library, skin-tone reweighting) and report figures are not included. Results are only comparable after `tools/verify_parity.py` passes.
